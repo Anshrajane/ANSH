@@ -1,0 +1,6 @@
+{
+  "name": "DECA – Digital Evidence Consistency Analyser",
+  "description": "Rule-based digital forensic framework for cross-artifact correlation, UTC timestamp normalization, and consistency analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
